@@ -1,7 +1,9 @@
 fastapi==0.165.0
 google-genai==3.6.1
 langgraph==1.2.23
+neo4j==6.4.1
 openpyxl==3.1.5
+playwright>=1.50,<2.0
 pydantic==2.14.4
 pymupdf==2.2
 python-dotenv==1.2.4
