@@ -1,0 +1,23 @@
+{
+  "node_labels": [
+    "Organization",
+    "PolicyDomain",
+    "Policy",
+    "PolicySection",
+    "Control",
+    "System",
+    "Owner"
+  ],
+  "relationships": [
+    {"type": "HAS_DOMAIN", "from": ["Organization"], "to": ["PolicyDomain"]},
+    {"type": "HAS_POLICY", "from": ["PolicyDomain"], "to": ["Policy"]},
+    {"type": "HAS_SECTION", "from": ["Policy"], "to": ["PolicySection"]},
+    {"type": "HAS_SUBSECTION", "from": ["PolicySection"], "to": ["PolicySection"]},
+    {"type": "REFERENCES", "from": ["PolicySection"], "to": ["PolicySection"]},
+    {"type": "ENFORCED_BY", "from": ["PolicySection"], "to": ["Control"]},
+    {"type": "GOVERNS", "from": ["PolicySection"], "to": ["System"]},
+    {"type": "IMPLEMENTED_IN", "from": ["Control"], "to": ["System"]},
+    {"type": "DEPENDS_ON", "from": ["System"], "to": ["System"]},
+    {"type": "OWNED_BY", "from": ["Policy", "PolicySection", "Control", "System"], "to": ["Owner"]}
+  ]
+}

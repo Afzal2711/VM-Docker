@@ -1,0 +1,36 @@
+/* Review queue list: a sticky header (tabs, search, criticality filter) over one collapsible group per regulation. */
+
+.fl-top { position: sticky; top: 0; z-index: 3; background: white; border-bottom: 1px solid var(--line); }
+.fl-top .mini-search { margin: 10px 12px 8px; }
+.fl-top .review-filter { border-bottom: 1px solid var(--line); }
+
+.fl-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 12px 10px; }
+.fl-chip { display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 9px; border: 1px solid var(--line); border-radius: 999px; background: white; color: #6b6f7b; font-size: 9px; font-weight: 600; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.fl-chip span { min-width: 15px; padding: 1px 4px; border-radius: 8px; background: #f0f0f3; font-size: 8px; text-align: center; }
+.fl-chip:hover { border-color: #cfcbea; color: var(--purple); }
+.fl-chip.on { background: var(--purple-soft); border-color: #cfc7ff; color: #5b4ac2; }
+.fl-chip.on span { background: white; }
+.fl-chip.critical.on { background: #feecec; border-color: #f3c3c3; color: #c33c3c; }
+.fl-chip.high.on { background: #fff0e3; border-color: #f4d3b5; color: #c66a25; }
+.fl-chip.medium.on { background: #fff8dc; border-color: #ecdca0; color: #9b7713; }
+.fl-chip.low.on { background: #eeecff; border-color: #d3cdf7; color: #6251ca; }
+
+.fl-group { border-bottom: 1px solid #e6e6ec; }
+.fl-group-head { width: 100%; display: flex; align-items: flex-start; gap: 10px; padding: 12px 13px; border: 0; background: #fafafc; text-align: left; cursor: pointer; transition: background .15s; }
+.fl-group-head:hover { background: #f4f2ff; }
+.fl-group.open .fl-group-head { background: #f7f6fd; border-bottom: 1px solid #eeeef1; }
+.fl-group-head .reg-logo { width: 30px; height: 30px; margin-top: 1px; }
+.fl-group-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.fl-group-text b { font-size: 10px; line-height: 1.35; color: #25262d; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.fl-group-text small { color: #858995; font-size: 8px; }
+.fl-mix { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+.fl-mix i { font-style: normal; font-size: 8px; font-weight: 600; padding: 1px 6px; border-radius: 5px; }
+.fl-mix .critical { background: #feecec; color: #c33c3c; }
+.fl-mix .high { background: #fff0e3; color: #c66a25; }
+.fl-mix .medium { background: #fff8dc; color: #9b7713; }
+.fl-mix .low { background: #eeecff; color: #6251ca; }
+.fl-chevron { flex: none; margin-top: 6px; color: #8b8f99; display: grid; transition: transform .2s; transform: rotate(-90deg); }
+.fl-group.open .fl-chevron { transform: none; }
+
+.fl-group-body .review-card { padding-left: 20px; }
+.fl-group-body .review-card:last-child { border-bottom: 0; }

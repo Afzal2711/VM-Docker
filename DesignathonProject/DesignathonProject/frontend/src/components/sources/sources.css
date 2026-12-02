@@ -1,0 +1,40 @@
+.modal.source-modal { width: min(880px, 94vw); height: min(780px, 92vh); display: flex; flex-direction: column; padding: 20px; }
+.source-modal .modal-head { margin-bottom: 12px; }
+.source-modal .modal-head h2 { margin-top: 9px; }
+.source-modal .segmented { align-self: flex-start; margin-bottom: 12px; }
+.source-modal .modal-actions { margin-top: 12px; }
+.source-modal h4 { margin: 14px 0 8px; color: #8b8f99; font-size: 8px; letter-spacing: .07em; text-transform: uppercase; }
+
+.source-pane { flex: 1; min-height: 0; overflow: auto; }
+.source-pane > .load-state { height: 100%; justify-content: center; }
+.source-filter { display: flex; align-items: center; gap: 9px; margin-bottom: 10px; }
+.source-filter .search-box { width: 320px; height: 33px; }
+.source-filter .select-button { height: 33px; }
+
+.chunk-list { display: flex; flex-direction: column; gap: 9px; }
+.chunk { padding: 12px 14px; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
+.chunk-head { display: grid; grid-template-columns: 9px 1fr auto; align-items: center; gap: 9px; margin-bottom: 8px; }
+.chunk-head i { width: 9px; height: 9px; border-radius: 50%; }
+.chunk-head b { font-size: 11px; }
+.chunk-head small { display: block; margin-top: 2px; color: #8b8f99; font-size: 8px; }
+.chunk-text { margin: 0; font-size: 10px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+.chunk-more { margin-top: 9px; }
+.chunk-more summary { display: inline-flex; align-items: center; gap: 4px; color: var(--purple); font-size: 9px; font-weight: 600; cursor: pointer; }
+.chunk-more[open] summary svg { transform: rotate(180deg); }
+.chunk-more .graph-props { margin: 8px 0 0; }
+.chunk-embedded { margin: 8px 0 0; padding: 9px 11px; border-radius: 7px; background: #f7f7fa; color: #5c606c; font-size: 9px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.document-view { display: flex; flex-direction: column; gap: 12px; }
+.document-view > * { flex: none; }
+.doc-page { border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+.doc-page header { padding: 8px 12px; border-bottom: 1px solid var(--line); background: #f7f7fa; color: #6b6f7b; font-size: 9px; font-weight: 700; }
+.doc-page header small { margin-left: 6px; font-weight: 500; }
+.doc-table { max-height: 520px; overflow: auto; }
+.doc-table table { width: 100%; border-collapse: collapse; font-size: 9px; }
+.doc-table th, .doc-table td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.doc-table th { position: sticky; top: 0; background: #f7f7fa; font-weight: 700; white-space: nowrap; }
+.doc-table td { min-width: 90px; line-height: 1.5; }
+
+.pdf-pane { display: flex; overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: #f1f2f6; }
+.pdf-frame { flex: 1; width: 100%; height: 100%; border: 0; }
+.modal .select-button select { width: auto; height: auto; border: 0; }

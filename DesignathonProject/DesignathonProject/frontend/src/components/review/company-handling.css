@@ -1,0 +1,25 @@
+.handling { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.handling-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.handling-head h4, .three-pane .handling-head h4 { margin: 0; color: #8b8f99; font-size: 8px; letter-spacing: .07em; text-transform: uppercase; }
+.handling-head .text-btn { font-size: 9px; }
+.handling-none { margin: 0; padding: 10px 12px; border-radius: 8px; background: #fef3f3; color: #a43a3a; font-size: 10px; line-height: 1.55; }
+
+.handling-item { border: 1px solid var(--line); border-radius: 9px; background: #fff; transition: border-color .15s, box-shadow .15s; }
+.handling-item:hover { border-color: #d7d1f5; }
+.handling-item.open { border-color: #c9c0f3; box-shadow: 0 2px 10px #6856d912; }
+.handling-toggle { width: 100%; display: flex; align-items: center; gap: 9px; padding: 9px 11px; border: 0; background: transparent; text-align: left; cursor: pointer; }
+.handling-toggle > svg:last-child { flex: none; margin-left: auto; color: #9497a1; transition: transform .15s; }
+.handling-item.open .handling-toggle > svg:last-child { transform: rotate(180deg); color: var(--purple); }
+.handling-title { min-width: 0; flex: 1; display: flex; flex-direction: column; }
+.handling-title small { color: #8b8f99; font-size: 7px; font-weight: 700; letter-spacing: .06em; overflow-wrap: anywhere; }
+.handling-title b { margin-top: 2px; font-size: 10px; line-height: 1.4; }
+.handling-title em { margin-top: 1px; color: #7d818c; font-size: 8.5px; font-style: normal; line-height: 1.4; }
+
+.handling-details { padding: 0 11px 11px; }
+.handling-text { margin: 0; padding: 9px 11px; border-radius: 7px; background: #f7f7fa; font-size: 9px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+.handling-facts { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0 0; }
+.handling-facts div { display: inline-flex; gap: 5px; padding: 3px 8px; border-radius: 5px; background: #f1f2f4; font-size: 8px; }
+.handling-facts dt { color: #8b8f99; }
+.handling-facts dd { margin: 0; font-weight: 600; }
+.handling-evidence { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); }
+.handling-evidence q { color: #5c606c; font-size: 9px; line-height: 1.55; }

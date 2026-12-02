@@ -1,0 +1,2393 @@
+{
+  "metadata": {
+    "document_reference": "AS/HB/2026-01",
+    "version": "1.0",
+    "date_of_issue": "2026-11-27",
+    "organization": "Arthveda Securities Ltd",
+    "source_documents": [
+      "Arthveda_Securities_Policy_Handbook.pdf",
+      "Arthveda_Control_Register.xlsx"
+    ],
+    "control_register": {
+      "document_reference": "AS/CR/2026-01",
+      "version": "1.0"
+    },
+    "extracted_at": "2026-11-27T15:48:56+00:00"
+  },
+  "nodes": [
+    {
+      "id": "ORG-ARTHVEDA",
+      "label": "Organization",
+      "properties": {
+        "id": "ORG-ARTHVEDA",
+        "name": "Arthveda Securities Ltd",
+        "cin": "U67120MH2011PLC219876",
+        "entity_types": [
+          "Stockbroker",
+          "Depository Participant"
+        ],
+        "registrations": [
+          "Stockbroker: INZ000312845",
+          "Depository Participant: IN-DP-612-2021"
+        ],
+        "registered_office": "Lower Parel, Mumbai, Maharashtra",
+        "hosting": "AWS Mumbai region (ap-south-1)",
+        "description": "Retail broking and depository services for resident and non-resident Indian clients, delivered through the Arthveda mobile and web applications."
+      }
+    },
+    {
+      "id": "DOM-01",
+      "label": "PolicyDomain",
+      "properties": {
+        "id": "DOM-01",
+        "name": "KYC and Client Onboarding",
+        "description": "This chapter contains the policies that govern how Arthveda identifies, verifies and onboards its clients, and how client accounts are maintained and closed."
+      }
+    },
+    {
+      "id": "POL-KYC-01",
+      "label": "Policy",
+      "properties": {
+        "id": "POL-KYC-01",
+        "policy_no": "AS/KYC/01",
+        "title": "Client Onboarding and KYC Policy",
+        "version": "3.1",
+        "effective_date": "2026-04-01",
+        "review_cycle": "Annual",
+        "approved_by": "Board of Directors"
+      }
+    },
+    {
+      "id": "SEC-KYC-1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-1",
+        "policy_id": "POL-KYC-01",
+        "section_no": "1",
+        "title": "Purpose and Scope",
+        "text": "This policy sets out how Arthveda Securities Ltd identifies, verifies and onboards clients for broking and depository services, in line with the SEBI KYC Master Circular dated October 12, 2023 and the Prevention of Money Laundering Act, 2002. It applies to all individual and non-individual clients, all onboarding channels, and all employees and vendors involved in client onboarding. The Principal Officer is responsible for anti-money laundering oversight of the onboarding process.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 1 Purpose and Scope",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-2",
+        "policy_id": "POL-KYC-01",
+        "section_no": "2",
+        "title": "Digital Onboarding",
+        "text": "Clients may open an account digitally through the Onboarding App. Digital onboarding consists of electronic collection of KYC information, online verification of documents, Video In-Person Verification and electronic signature of the account opening form.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 2 Digital Onboarding",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-2.1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-2.1",
+        "policy_id": "POL-KYC-01",
+        "section_no": "2.1",
+        "title": "Eligibility for Digital Onboarding",
+        "text": "Digital onboarding is available only to clients who are physically located in India at the time of onboarding. The Onboarding App shall confirm through IP geolocation that the client device is in India, and sessions originating outside India shall be terminated before they reach the VIPV Platform. Non-resident Indian clients, Overseas Citizen of India cardholders and foreign nationals residing outside India shall not be onboarded digitally. Such clients shall submit physical KYC documents attested by an authorised signatory and complete in-person verification at an Arthveda branch. Video In-Person Verification requirements are set out in Section 2.3 of this policy.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 2 Digital Onboarding > 2.1 Eligibility for Digital Onboarding",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-2.2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-2.2",
+        "policy_id": "POL-KYC-01",
+        "section_no": "2.2",
+        "title": "Collection of KYC Information",
+        "text": "KYC information shall be collected from the client in the CKYCRR template prescribed for individuals, through the Onboarding App. The PAN of the client shall be verified with the Income Tax database, and the client shall not be asked to upload a copy of the PAN card. Where a Central KYC Identifier is available, the existing record shall be retrieved through the CKYCRR Connector and the identifier recorded in the Back-office Client Master. Proof of identity and proof of address shall be collected as an officially valid document, or fetched as an equivalent e-document through DigiLocker. Income range, occupation, FATCA and CRS declarations and Politically Exposed Person status shall be captured in Part II of the account opening form.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 2 Digital Onboarding > 2.2 Collection of KYC Information",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-2.3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-2.3",
+        "policy_id": "POL-KYC-01",
+        "section_no": "2.3",
+        "title": "Video In-Person Verification",
+        "text": "Where physical in-person verification is not carried out, Arthveda shall complete Video In-Person Verification through the VIPV Platform. The consent of the client shall be recorded in an auditable and alteration-proof manner. The VIPV Platform shall initiate random actions to confirm that the session is live, perform face liveness and spoof detection, and record the session with live GPS coordinates and a date and time stamp using tamper-proof technology. Connections through VPNs, proxy servers or spoofed IP addresses shall be blocked. An authorised official of Arthveda shall be present during every session, and sessions shall be subject to concurrent audit. Encryption of data between the client device and the platform shall follow Section 3.2 of the Information Security Policy (AS/ISP/01).",
+        "breadcrumb": "Client Onboarding and KYC Policy > 2 Digital Onboarding > 2.3 Video In-Person Verification",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-2.4",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-2.4",
+        "policy_id": "POL-KYC-01",
+        "section_no": "2.4",
+        "title": "Verification of Mobile Number and Email",
+        "text": "The mobile number and email address of every client shall be verified through a one-time password sent by the SMS and Email Gateway before the account is activated in the Onboarding App. OTP verification is mandatory for all clients, including clients whose mobile number is already tagged as verified and Aadhaar-seeded in the KRA system. All client communications shall be sent only to the verified mobile number and email address.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 2 Digital Onboarding > 2.4 Verification of Mobile Number and Email",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-3",
+        "policy_id": "POL-KYC-01",
+        "section_no": "3",
+        "title": "KRA and CKYCRR Reporting",
+        "text": "Arthveda reports the KYC records of its clients to a KYC Registration Agency through the KRA Gateway, and to the Central KYC Records Registry through the CKYCRR Connector.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 3 KRA and CKYCRR Reporting",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-3.1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-3.1",
+        "policy_id": "POL-KYC-01",
+        "section_no": "3.1",
+        "title": "Upload of KYC Records to the KRA",
+        "text": "After completing the KYC process for a new client, KYC Operations shall upload the KYC record through the KRA Gateway within three working days from the date of completion of the KYC process. The upload shall include Part I of the account opening form in the CKYCRR template and the Part II information described in Section 2.2 of this policy: income range, FATCA and CRS details, Politically Exposed Person status, occupation and the Central KYC Identifier, where available. Any modification to client KYC details shall be uploaded within the same timeline, and the upload status shall be tracked in the Back-office Client Master.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 3 KRA and CKYCRR Reporting > 3.1 Upload of KYC Records to the KRA",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-3.2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-3.2",
+        "policy_id": "POL-KYC-01",
+        "section_no": "3.2",
+        "title": "Use of Records Fetched from the KRA",
+        "text": "When a KYC record is fetched through the KRA Gateway, KYC Operations shall review the attribute-wise validation tags shared by the KRA. For attributes that are not tagged as validated, additional information or documents shall be obtained from the client before the account is activated. Arthveda retains ultimate responsibility for the KYC of its clients, including enhanced due diligence appropriate to the risk profile of each client.",
+        "breadcrumb": "Client Onboarding and KYC Policy > 3 KRA and CKYCRR Reporting > 3.2 Use of Records Fetched from the KRA",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-KYC-4",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-KYC-4",
+        "policy_id": "POL-KYC-01",
+        "section_no": "4",
+        "title": "Record Keeping",
+        "text": "KYC records, account opening forms, VIPV recordings and supporting documents shall be stored in the Document Management System. They shall be retained for the periods set out in Section 3.1 of the Data Privacy and Retention Policy (AS/DP/01).",
+        "breadcrumb": "Client Onboarding and KYC Policy > 4 Record Keeping",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "POL-ACC-01",
+      "label": "Policy",
+      "properties": {
+        "id": "POL-ACC-01",
+        "policy_no": "AS/ACC/01",
+        "title": "Account Maintenance and Closure Policy",
+        "version": "2.0",
+        "effective_date": "2026-04-01",
+        "review_cycle": "Annual",
+        "approved_by": "Risk Management Committee"
+      }
+    },
+    {
+      "id": "SEC-ACC-1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ACC-1",
+        "policy_id": "POL-ACC-01",
+        "section_no": "1",
+        "title": "Purpose and Scope",
+        "text": "This policy governs the maintenance, modification and closure of client trading and demat accounts held with Arthveda Securities Ltd. It applies to all client accounts and to the KYC Operations, Back-office and Customer Service teams.",
+        "breadcrumb": "Account Maintenance and Closure Policy > 1 Purpose and Scope",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-ACC-2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ACC-2",
+        "policy_id": "POL-ACC-01",
+        "section_no": "2",
+        "title": "Account Closure",
+        "text": "A client may request account closure through the Onboarding App or by a signed written request. Customer Service shall confirm that there are no open positions, pending obligations or balances, transfer any remaining securities as instructed by the client, and settle the funds balance within five working days of the request. Back-office shall then mark the account as closed in the Back-office Client Master and disable trading access in the Trading OMS. A closure confirmation shall be sent to the email address verified under Section 2.4 of the Client Onboarding and KYC Policy (AS/KYC/01).",
+        "breadcrumb": "Account Maintenance and Closure Policy > 2 Account Closure",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-ACC-3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ACC-3",
+        "policy_id": "POL-ACC-01",
+        "section_no": "3",
+        "title": "Dormant and Incomplete Accounts",
+        "text": "Accounts with no trades for twenty-four months shall be flagged as inactive in the Back-office Client Master, and the client shall be asked to reconfirm their KYC details before trading resumes. Applications where the KYC record of the client was fetched from the KRA but the account was not opened shall be marked incomplete and archived in the Document Management System after ninety days.",
+        "breadcrumb": "Account Maintenance and Closure Policy > 3 Dormant and Incomplete Accounts",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "SEC-ACC-4",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ACC-4",
+        "policy_id": "POL-ACC-01",
+        "section_no": "4",
+        "title": "Change of Client Details",
+        "text": "Requests to change the name, address, mobile number or email of a client shall be supported by the documents specified in the Client Onboarding and KYC Policy, verified against the original documents, and updated in the Back-office Client Master. Updated details shall be reported to the KRA as described in Section 3.1 of the Client Onboarding and KYC Policy (AS/KYC/01).",
+        "breadcrumb": "Account Maintenance and Closure Policy > 4 Change of Client Details",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-04-01"
+      }
+    },
+    {
+      "id": "DOM-02",
+      "label": "PolicyDomain",
+      "properties": {
+        "id": "DOM-02",
+        "name": "Information Security",
+        "description": "This chapter contains the policies that protect the confidentiality, integrity and availability of Arthveda information, ICT systems and outsourced services."
+      }
+    },
+    {
+      "id": "POL-ISP-01",
+      "label": "Policy",
+      "properties": {
+        "id": "POL-ISP-01",
+        "policy_no": "AS/ISP/01",
+        "title": "Information Security Policy",
+        "version": "4.0",
+        "effective_date": "2026-01-15",
+        "review_cycle": "Annual",
+        "approved_by": "Board of Directors"
+      }
+    },
+    {
+      "id": "SEC-ISP-1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ISP-1",
+        "policy_id": "POL-ISP-01",
+        "section_no": "1",
+        "title": "Purpose and Scope",
+        "text": "This policy defines the information security requirements that protect Arthveda information and ICT systems. It applies to all employees, contractors, vendors and ICT systems, whether hosted on premises, in the AWS Mumbai region or by a vendor.",
+        "breadcrumb": "Information Security Policy > 1 Purpose and Scope",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-01-15"
+      }
+    },
+    {
+      "id": "SEC-ISP-2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ISP-2",
+        "policy_id": "POL-ISP-01",
+        "section_no": "2",
+        "title": "Access Control",
+        "text": "Access to ICT systems shall be granted on a least-privilege, role basis and approved by the application owner. Multi-factor authentication is mandatory for remote access, privileged accounts and all access to the Back-office Client Master and the Trading OMS. User access shall be reviewed every quarter, and access for leavers shall be removed within one working day.",
+        "breadcrumb": "Information Security Policy > 2 Access Control",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-01-15"
+      }
+    },
+    {
+      "id": "SEC-ISP-3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ISP-3",
+        "policy_id": "POL-ISP-01",
+        "section_no": "3",
+        "title": "Cryptography",
+        "text": "Client data and other confidential information shall be protected with strong encryption, using keys managed in the AWS Key Management Service. Encryption keys shall be rotated at least once a year.",
+        "breadcrumb": "Information Security Policy > 3 Cryptography",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-01-15"
+      }
+    },
+    {
+      "id": "SEC-ISP-3.1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ISP-3.1",
+        "policy_id": "POL-ISP-01",
+        "section_no": "3.1",
+        "title": "Data at Rest",
+        "text": "Databases, file stores and backups that hold client data shall be encrypted with AES-256. This applies to the Back-office Client Master, the Document Management System and all backups of these systems.",
+        "breadcrumb": "Information Security Policy > 3 Cryptography > 3.1 Data at Rest",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-01-15"
+      }
+    },
+    {
+      "id": "SEC-ISP-3.2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ISP-3.2",
+        "policy_id": "POL-ISP-01",
+        "section_no": "3.2",
+        "title": "Data in Transit",
+        "text": "All data in transit shall be encrypted using TLS 1.2 or higher. Data exchanged between the client device and the Onboarding App or the VIPV Platform shall be encrypted end to end, up to the hosting point of the application.",
+        "breadcrumb": "Information Security Policy > 3 Cryptography > 3.2 Data in Transit",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-01-15"
+      }
+    },
+    {
+      "id": "SEC-ISP-4",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ISP-4",
+        "policy_id": "POL-ISP-01",
+        "section_no": "4",
+        "title": "CERT-In Point of Contact",
+        "text": "The Chief Information Security Officer is designated as the Point of Contact of Arthveda for CERT-In. The Point of Contact details shall be submitted to CERT-In in the format specified by CERT-In and updated within seven days of any change. All communications and directions from CERT-In shall be routed to the Point of Contact, who shall coordinate the response in accordance with Section 3 of the Cyber Incident Response Policy (AS/IRP/01).",
+        "breadcrumb": "Information Security Policy > 4 CERT-In Point of Contact",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-01-15"
+      }
+    },
+    {
+      "id": "SEC-ISP-5",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-ISP-5",
+        "policy_id": "POL-ISP-01",
+        "section_no": "5",
+        "title": "Cyber Security and Cyber Resilience Framework",
+        "text": "Arthveda ICT systems, including the Onboarding App and the VIPV Platform used for client onboarding and KYC, shall comply with the SEBI Cyber Security and Cyber Resilience Framework. Compliance shall be assessed every year by an independent auditor, and the findings shall be reported to the Technology Committee of the Board.",
+        "breadcrumb": "Information Security Policy > 5 Cyber Security and Cyber Resilience Framework",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-01-15"
+      }
+    },
+    {
+      "id": "POL-TPR-01",
+      "label": "Policy",
+      "properties": {
+        "id": "POL-TPR-01",
+        "policy_no": "AS/TPR/01",
+        "title": "Outsourcing and Vendor Risk Policy",
+        "version": "1.2",
+        "effective_date": "2026-02-01",
+        "review_cycle": "Annual",
+        "approved_by": "Risk Management Committee"
+      }
+    },
+    {
+      "id": "SEC-TPR-1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-TPR-1",
+        "policy_id": "POL-TPR-01",
+        "section_no": "1",
+        "title": "Purpose and Scope",
+        "text": "This policy governs the selection, onboarding and oversight of vendors that provide services or ICT systems to Arthveda, including outsourced activities that involve client data. It applies to all vendor relationships approved by the Vendor Management team.",
+        "breadcrumb": "Outsourcing and Vendor Risk Policy > 1 Purpose and Scope",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-02-01"
+      }
+    },
+    {
+      "id": "SEC-TPR-2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-TPR-2",
+        "policy_id": "POL-TPR-01",
+        "section_no": "2",
+        "title": "Vendor Due Diligence",
+        "text": "Before a vendor is engaged, Vendor Management shall complete a risk assessment covering the financial standing, information security controls, data localisation and regulatory compliance of the vendor. Vendors that process client data, such as the providers of the VIPV Platform and the SMS and Email Gateway, shall store that data in India, complete a security questionnaire, agree to audit rights in the contract, and meet the requirements of Section 5 of the Information Security Policy (AS/ISP/01).",
+        "breadcrumb": "Outsourcing and Vendor Risk Policy > 2 Vendor Due Diligence",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-02-01"
+      }
+    },
+    {
+      "id": "SEC-TPR-3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-TPR-3",
+        "policy_id": "POL-TPR-01",
+        "section_no": "3",
+        "title": "Ongoing Monitoring",
+        "text": "Critical vendors, including the providers of the VIPV Platform and the SMS and Email Gateway, shall be reviewed every year against their contracted service levels and security obligations. Security incidents reported by a vendor shall be handled under Section 3 of the Cyber Incident Response Policy (AS/IRP/01).",
+        "breadcrumb": "Outsourcing and Vendor Risk Policy > 3 Ongoing Monitoring",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-02-01"
+      }
+    },
+    {
+      "id": "DOM-03",
+      "label": "PolicyDomain",
+      "properties": {
+        "id": "DOM-03",
+        "name": "Incident Management",
+        "description": "This chapter sets out how Arthveda detects, responds to and reports cyber security incidents."
+      }
+    },
+    {
+      "id": "POL-IRP-01",
+      "label": "Policy",
+      "properties": {
+        "id": "POL-IRP-01",
+        "policy_no": "AS/IRP/01",
+        "title": "Cyber Incident Response Policy",
+        "version": "2.3",
+        "effective_date": "2025-07-01",
+        "review_cycle": "Annual",
+        "approved_by": "Board of Directors"
+      }
+    },
+    {
+      "id": "SEC-IRP-1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-IRP-1",
+        "policy_id": "POL-IRP-01",
+        "section_no": "1",
+        "title": "Purpose and Scope",
+        "text": "This policy sets out how Arthveda detects, responds to, reports and learns from cyber security incidents affecting its ICT systems, data or vendors. It applies to all employees, vendors and ICT systems.",
+        "breadcrumb": "Cyber Incident Response Policy > 1 Purpose and Scope",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-07-01"
+      }
+    },
+    {
+      "id": "SEC-IRP-2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-IRP-2",
+        "policy_id": "POL-IRP-01",
+        "section_no": "2",
+        "title": "Incident Classification",
+        "text": "The Security Operations team shall classify each incident raised from the SIEM or reported by staff as Critical, High, Medium or Low, based on its impact on client data, trading operations and regulatory obligations. Critical and High incidents shall be escalated to the Chief Information Security Officer immediately.",
+        "breadcrumb": "Cyber Incident Response Policy > 2 Incident Classification",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-07-01"
+      }
+    },
+    {
+      "id": "SEC-IRP-3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-IRP-3",
+        "policy_id": "POL-IRP-01",
+        "section_no": "3",
+        "title": "Regulatory Reporting",
+        "text": "Reportable cyber incidents shall be reported to CERT-In and to SEBI within twenty-four hours of the incident being detected. The report shall be submitted by the Point of Contact designated under Section 4 of the Information Security Policy (AS/ISP/01), in the format prescribed by the regulator. The report shall include the relevant logs retained under Section 2 of the Logging and Time Synchronisation Standard (AS/LOG/01). Updates shall be provided until the incident is closed.",
+        "breadcrumb": "Cyber Incident Response Policy > 3 Regulatory Reporting",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-07-01"
+      }
+    },
+    {
+      "id": "SEC-IRP-4",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-IRP-4",
+        "policy_id": "POL-IRP-01",
+        "section_no": "4",
+        "title": "Post-Incident Review",
+        "text": "A root-cause analysis shall be completed within fifteen working days of closing a Critical or High incident. Lessons learned shall be presented to the Technology Committee of the Board, and corrective actions shall be tracked to completion.",
+        "breadcrumb": "Cyber Incident Response Policy > 4 Post-Incident Review",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-07-01"
+      }
+    },
+    {
+      "id": "DOM-04",
+      "label": "PolicyDomain",
+      "properties": {
+        "id": "DOM-04",
+        "name": "Logging and Monitoring",
+        "description": "This chapter sets out the standards for log collection and retention, security monitoring and clock synchronisation across Arthveda ICT systems."
+      }
+    },
+    {
+      "id": "POL-LOG-01",
+      "label": "Policy",
+      "properties": {
+        "id": "POL-LOG-01",
+        "policy_no": "AS/LOG/01",
+        "title": "Logging and Time Synchronisation Standard",
+        "version": "1.4",
+        "effective_date": "2025-10-01",
+        "review_cycle": "Annual",
+        "approved_by": "Technology Committee"
+      }
+    },
+    {
+      "id": "SEC-LOG-1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-LOG-1",
+        "policy_id": "POL-LOG-01",
+        "section_no": "1",
+        "title": "Purpose and Scope",
+        "text": "This standard sets out the logging, monitoring and time synchronisation requirements for all ICT systems operated by or for Arthveda, including vendor-hosted systems that process client data.",
+        "breadcrumb": "Logging and Time Synchronisation Standard > 1 Purpose and Scope",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-10-01"
+      }
+    },
+    {
+      "id": "SEC-LOG-2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-LOG-2",
+        "policy_id": "POL-LOG-01",
+        "section_no": "2",
+        "title": "Log Collection and Retention",
+        "text": "All ICT systems, including the Back-office Client Master and the Trading OMS, shall forward security and application logs to the SIEM. Logs shall be retained in the SIEM for a rolling period of ninety days and stored in the AWS Mumbai region. Logs shall be protected against tampering and made available to the Chief Information Security Officer for incident investigation and regulatory requests.",
+        "breadcrumb": "Logging and Time Synchronisation Standard > 2 Log Collection and Retention",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-10-01"
+      }
+    },
+    {
+      "id": "SEC-LOG-3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-LOG-3",
+        "policy_id": "POL-LOG-01",
+        "section_no": "3",
+        "title": "Time Synchronisation",
+        "text": "All servers, network devices and applications shall synchronise their clocks with the internal NTP Servers of Arthveda. The internal NTP Servers shall synchronise with the public pool.ntp.org time servers. Clock drift of more than one second shall raise an alert in the SIEM.",
+        "breadcrumb": "Logging and Time Synchronisation Standard > 3 Time Synchronisation",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-10-01"
+      }
+    },
+    {
+      "id": "SEC-LOG-4",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-LOG-4",
+        "policy_id": "POL-LOG-01",
+        "section_no": "4",
+        "title": "Security Monitoring",
+        "text": "The Security Operations Centre shall monitor SIEM alerts twenty-four hours a day, seven days a week. Alerts shall be triaged and, where needed, raised as incidents and classified in accordance with Section 2 of the Cyber Incident Response Policy (AS/IRP/01).",
+        "breadcrumb": "Logging and Time Synchronisation Standard > 4 Security Monitoring",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2025-10-01"
+      }
+    },
+    {
+      "id": "DOM-05",
+      "label": "PolicyDomain",
+      "properties": {
+        "id": "DOM-05",
+        "name": "Data Protection",
+        "description": "This chapter sets out how Arthveda processes, retains and disposes of personal data in line with the Digital Personal Data Protection Act, 2023."
+      }
+    },
+    {
+      "id": "POL-DP-01",
+      "label": "Policy",
+      "properties": {
+        "id": "POL-DP-01",
+        "policy_no": "AS/DP/01",
+        "title": "Data Privacy and Retention Policy",
+        "version": "2.1",
+        "effective_date": "2026-03-01",
+        "review_cycle": "Annual",
+        "approved_by": "Board of Directors"
+      }
+    },
+    {
+      "id": "SEC-DP-1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-DP-1",
+        "policy_id": "POL-DP-01",
+        "section_no": "1",
+        "title": "Purpose and Scope",
+        "text": "This policy sets out how Arthveda collects, uses, stores and disposes of the personal data of clients and employees, in line with the Digital Personal Data Protection Act, 2023. It applies to all personal data processed by Arthveda or by vendors on its behalf.",
+        "breadcrumb": "Data Privacy and Retention Policy > 1 Purpose and Scope",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-03-01"
+      }
+    },
+    {
+      "id": "SEC-DP-2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-DP-2",
+        "policy_id": "POL-DP-01",
+        "section_no": "2",
+        "title": "Consent and Notice",
+        "text": "Before collecting personal data, Arthveda shall give the client a clear notice describing the personal data collected, the purpose of processing and the rights of the client. Consent shall be recorded with a date and time stamp in the Onboarding App, and the client shall be able to withdraw consent through the same channel.",
+        "breadcrumb": "Data Privacy and Retention Policy > 2 Consent and Notice",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-03-01"
+      }
+    },
+    {
+      "id": "SEC-DP-3",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-DP-3",
+        "policy_id": "POL-DP-01",
+        "section_no": "3",
+        "title": "Data Retention and Disposal",
+        "text": "Personal data shall be kept only as long as required for the purpose for which it was collected, or as required by law. Retention periods and disposal requirements are set out below.",
+        "breadcrumb": "Data Privacy and Retention Policy > 3 Data Retention and Disposal",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-03-01"
+      }
+    },
+    {
+      "id": "SEC-DP-3.1",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-DP-3.1",
+        "policy_id": "POL-DP-01",
+        "section_no": "3.1",
+        "title": "Retention Periods",
+        "text": "KYC records and account documents held in the Document Management System and the Back-office Client Master shall be retained for eight years after the business relationship ends. Transaction records shall be retained for eight years. ICT system logs shall be retained as set out in Section 2 of the Logging and Time Synchronisation Standard (AS/LOG/01). This also applies to the records described in Section 4 of the Client Onboarding and KYC Policy (AS/KYC/01).",
+        "breadcrumb": "Data Privacy and Retention Policy > 3 Data Retention and Disposal > 3.1 Retention Periods",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-03-01"
+      }
+    },
+    {
+      "id": "SEC-DP-3.2",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-DP-3.2",
+        "policy_id": "POL-DP-01",
+        "section_no": "3.2",
+        "title": "Secure Disposal",
+        "text": "When the retention period ends, personal data in the Back-office Client Master and the Document Management System shall be deleted by an automated purge job, or securely destroyed in the case of physical records. Each purge run shall be logged and reviewed by the Data Protection Officer every quarter.",
+        "breadcrumb": "Data Privacy and Retention Policy > 3 Data Retention and Disposal > 3.2 Secure Disposal",
+        "depth": 2,
+        "status": "Approved",
+        "updated_at": "2026-03-01"
+      }
+    },
+    {
+      "id": "SEC-DP-4",
+      "label": "PolicySection",
+      "properties": {
+        "id": "SEC-DP-4",
+        "policy_id": "POL-DP-01",
+        "section_no": "4",
+        "title": "Data Principal Requests",
+        "text": "Requests from clients to access, correct or erase their personal data shall be logged in the Back-office Client Master and resolved within thirty days. Requests that conflict with a legal retention requirement shall be explained to the client in writing.",
+        "breadcrumb": "Data Privacy and Retention Policy > 4 Data Principal Requests",
+        "depth": 1,
+        "status": "Approved",
+        "updated_at": "2026-03-01"
+      }
+    },
+    {
+      "id": "SYS-ONB",
+      "label": "System",
+      "properties": {
+        "id": "SYS-ONB",
+        "name": "Onboarding App",
+        "category": "Customer Application",
+        "criticality": "High",
+        "stores_pii": true,
+        "hosting": "AWS Mumbai",
+        "description": "Mobile and web application used by clients to submit KYC information, upload documents and sign the account opening form electronically."
+      }
+    },
+    {
+      "id": "SYS-VIPV",
+      "label": "System",
+      "properties": {
+        "id": "SYS-VIPV",
+        "name": "VIPV Platform",
+        "category": "Vendor SaaS",
+        "criticality": "High",
+        "stores_pii": true,
+        "hosting": "Vendor cloud (India)",
+        "description": "Third-party platform for Video In-Person Verification, providing liveness detection, geo-tagging and session recording."
+      }
+    },
+    {
+      "id": "SYS-KRA",
+      "label": "System",
+      "properties": {
+        "id": "SYS-KRA",
+        "name": "KRA Gateway",
+        "category": "Integration",
+        "criticality": "High",
+        "stores_pii": true,
+        "hosting": "AWS Mumbai",
+        "description": "Integration service that uploads KYC records to the KYC Registration Agency and retrieves existing client records."
+      }
+    },
+    {
+      "id": "SYS-CKYC",
+      "label": "System",
+      "properties": {
+        "id": "SYS-CKYC",
+        "name": "CKYCRR Connector",
+        "category": "Integration",
+        "criticality": "Medium",
+        "stores_pii": true,
+        "hosting": "AWS Mumbai",
+        "description": "Integration service that searches and downloads client records from the Central KYC Records Registry."
+      }
+    },
+    {
+      "id": "SYS-BO",
+      "label": "System",
+      "properties": {
+        "id": "SYS-BO",
+        "name": "Back-office Client Master",
+        "category": "Core Application",
+        "criticality": "Critical",
+        "stores_pii": true,
+        "hosting": "AWS Mumbai",
+        "description": "System of record for client accounts, KYC status, account closures and client master data."
+      }
+    },
+    {
+      "id": "SYS-OMS",
+      "label": "System",
+      "properties": {
+        "id": "SYS-OMS",
+        "name": "Trading OMS",
+        "category": "Core Application",
+        "criticality": "Critical",
+        "stores_pii": false,
+        "hosting": "AWS Mumbai",
+        "description": "Order management system that routes client orders to the exchanges and enforces trading access."
+      }
+    },
+    {
+      "id": "SYS-SIEM",
+      "label": "System",
+      "properties": {
+        "id": "SYS-SIEM",
+        "name": "SIEM",
+        "category": "Security Tooling",
+        "criticality": "High",
+        "stores_pii": false,
+        "hosting": "AWS Mumbai",
+        "description": "Security information and event management platform that collects, correlates and stores logs from ICT systems."
+      }
+    },
+    {
+      "id": "SYS-NTP",
+      "label": "System",
+      "properties": {
+        "id": "SYS-NTP",
+        "name": "NTP Servers",
+        "category": "Infrastructure",
+        "criticality": "Medium",
+        "stores_pii": false,
+        "hosting": "AWS Mumbai",
+        "description": "Internal Network Time Protocol servers that provide the reference clock for ICT systems."
+      }
+    },
+    {
+      "id": "SYS-DMS",
+      "label": "System",
+      "properties": {
+        "id": "SYS-DMS",
+        "name": "Document Management System",
+        "category": "Core Application",
+        "criticality": "High",
+        "stores_pii": true,
+        "hosting": "AWS Mumbai",
+        "description": "Repository for KYC documents, account opening forms and VIPV recordings, with retention and purge rules."
+      }
+    },
+    {
+      "id": "SYS-NOTIFY",
+      "label": "System",
+      "properties": {
+        "id": "SYS-NOTIFY",
+        "name": "SMS and Email Gateway",
+        "category": "Vendor SaaS",
+        "criticality": "Medium",
+        "stores_pii": true,
+        "hosting": "Vendor cloud (India)",
+        "description": "Third-party service that sends one-time passwords, account alerts and client communications."
+      }
+    },
+    {
+      "id": "OWN-AS10427",
+      "label": "Owner",
+      "properties": {
+        "id": "OWN-AS10427",
+        "employee_id": "AS10427",
+        "name": "Ananya Rao",
+        "role": "Chief Compliance Officer",
+        "department": "Compliance",
+        "email": "ananya.rao@arthveda.in"
+      }
+    },
+    {
+      "id": "OWN-AS10518",
+      "label": "Owner",
+      "properties": {
+        "id": "OWN-AS10518",
+        "employee_id": "AS10518",
+        "name": "Vikram Sethi",
+        "role": "Principal Officer (PMLA)",
+        "department": "Compliance",
+        "email": "vikram.sethi@arthveda.in"
+      }
+    },
+    {
+      "id": "OWN-AS10233",
+      "label": "Owner",
+      "properties": {
+        "id": "OWN-AS10233",
+        "employee_id": "AS10233",
+        "name": "Rahul Mehta",
+        "role": "Chief Information Security Officer",
+        "department": "Information Security",
+        "email": "rahul.mehta@arthveda.in"
+      }
+    },
+    {
+      "id": "OWN-AS10691",
+      "label": "Owner",
+      "properties": {
+        "id": "OWN-AS10691",
+        "employee_id": "AS10691",
+        "name": "Priya Nair",
+        "role": "Head of KYC Operations",
+        "department": "Operations",
+        "email": "priya.nair@arthveda.in"
+      }
+    },
+    {
+      "id": "OWN-AS10384",
+      "label": "Owner",
+      "properties": {
+        "id": "OWN-AS10384",
+        "employee_id": "AS10384",
+        "name": "Suresh Iyer",
+        "role": "Head of IT Infrastructure",
+        "department": "Information Technology",
+        "email": "suresh.iyer@arthveda.in"
+      }
+    },
+    {
+      "id": "OWN-AS10755",
+      "label": "Owner",
+      "properties": {
+        "id": "OWN-AS10755",
+        "employee_id": "AS10755",
+        "name": "Meera Kulkarni",
+        "role": "Data Protection Officer",
+        "department": "Legal and Compliance",
+        "email": "meera.kulkarni@arthveda.in"
+      }
+    },
+    {
+      "id": "OWN-AS10812",
+      "label": "Owner",
+      "properties": {
+        "id": "OWN-AS10812",
+        "employee_id": "AS10812",
+        "name": "Arjun Desai",
+        "role": "Head of Vendor Management",
+        "department": "Procurement",
+        "email": "arjun.desai@arthveda.in"
+      }
+    },
+    {
+      "id": "CTL-KYC-01",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-01",
+        "name": "PAN verification with Income Tax database",
+        "description": "Verifies the PAN and name of every client against the Income Tax database during onboarding.",
+        "control_type": "Preventive",
+        "frequency": "Per onboarding",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-09-15"
+      }
+    },
+    {
+      "id": "CTL-KYC-02",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-02",
+        "name": "India geolocation check for digital onboarding",
+        "description": "Terminates onboarding sessions whose IP geolocation is outside India.",
+        "control_type": "Preventive",
+        "frequency": "Per session",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-09-15"
+      }
+    },
+    {
+      "id": "CTL-KYC-03",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-03",
+        "name": "VIPV liveness and spoof detection",
+        "description": "Checks face liveness and detects spoofing attempts in every VIPV session.",
+        "control_type": "Preventive",
+        "frequency": "Per session",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-08-20"
+      }
+    },
+    {
+      "id": "CTL-KYC-04",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-04",
+        "name": "VIPV VPN and proxy blocking",
+        "description": "Blocks VIPV sessions from known VPN, proxy and spoofed IP addresses.",
+        "control_type": "Preventive",
+        "frequency": "Per session",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-08-20"
+      }
+    },
+    {
+      "id": "CTL-KYC-05",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-05",
+        "name": "VIPV geo-tagging and tamper-proof recording",
+        "description": "Records each VIPV session with live GPS coordinates and a time stamp, and stores the recording in the Document Management System.",
+        "control_type": "Detective",
+        "frequency": "Per session",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-08-20"
+      }
+    },
+    {
+      "id": "CTL-KYC-06",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-06",
+        "name": "VIPV official presence and concurrent audit",
+        "description": "Confirms that an authorised official attended each VIPV session, and samples sessions daily for concurrent audit.",
+        "control_type": "Detective",
+        "frequency": "Daily",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-10-05"
+      }
+    },
+    {
+      "id": "CTL-KYC-07",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-07",
+        "name": "Mobile and email OTP verification",
+        "description": "Sends one-time passwords to verify the mobile number and email of every client before activation.",
+        "control_type": "Preventive",
+        "frequency": "Per onboarding",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-09-15"
+      }
+    },
+    {
+      "id": "CTL-KYC-08",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-08",
+        "name": "KRA upload timeline monitoring",
+        "description": "Daily exception report of KYC records not uploaded to the KRA within three working days of KYC completion.",
+        "control_type": "Detective",
+        "frequency": "Daily",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-10-01"
+      }
+    },
+    {
+      "id": "CTL-KYC-09",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-09",
+        "name": "KRA validation tag review",
+        "description": "Reviews attribute-wise validation tags on records fetched from the KRA and requests missing information from the client.",
+        "control_type": "Preventive",
+        "frequency": "Per onboarding",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-10-01"
+      }
+    },
+    {
+      "id": "CTL-KYC-10",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-KYC-10",
+        "name": "KYC record retention rule",
+        "description": "Applies the eight-year retention rule to KYC records held in the Document Management System.",
+        "control_type": "Preventive",
+        "frequency": "Continuous",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-07-10"
+      }
+    },
+    {
+      "id": "CTL-ACC-01",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-ACC-01",
+        "name": "Account closure checklist",
+        "description": "Checklist confirming settlement of balances, closure in the client master and removal of trading access.",
+        "control_type": "Preventive",
+        "frequency": "Per request",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-06-30"
+      }
+    },
+    {
+      "id": "CTL-ACC-02",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-ACC-02",
+        "name": "Dormant and incomplete account review",
+        "description": "Monthly review that flags inactive accounts and archives incomplete applications after ninety days.",
+        "control_type": "Detective",
+        "frequency": "Monthly",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-06-30"
+      }
+    },
+    {
+      "id": "CTL-ISP-01",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-ISP-01",
+        "name": "MFA and quarterly access review",
+        "description": "Enforces multi-factor authentication and reviews user access to core systems every quarter.",
+        "control_type": "Preventive",
+        "frequency": "Quarterly",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-10-15"
+      }
+    },
+    {
+      "id": "CTL-ISP-02",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-ISP-02",
+        "name": "Encryption at rest and in transit",
+        "description": "Enforces AES-256 encryption at rest and TLS 1.2 or higher in transit for systems holding client data.",
+        "control_type": "Preventive",
+        "frequency": "Continuous",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-10-15"
+      }
+    },
+    {
+      "id": "CTL-ISP-03",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-ISP-03",
+        "name": "CERT-In Point of Contact register",
+        "description": "Maintains the CERT-In Point of Contact details and records each update submitted to CERT-In.",
+        "control_type": "Directive",
+        "frequency": "On change",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-05-12"
+      }
+    },
+    {
+      "id": "CTL-ISP-04",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-ISP-04",
+        "name": "Annual cyber resilience audit",
+        "description": "Independent annual audit of compliance with the SEBI Cyber Security and Cyber Resilience Framework.",
+        "control_type": "Detective",
+        "frequency": "Annual",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-03-31"
+      }
+    },
+    {
+      "id": "CTL-TPR-01",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-TPR-01",
+        "name": "Vendor security assessment",
+        "description": "Security questionnaire and risk assessment before engagement, repeated every year for critical vendors.",
+        "control_type": "Preventive",
+        "frequency": "Annual",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-02-28"
+      }
+    },
+    {
+      "id": "CTL-IRP-01",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-IRP-01",
+        "name": "Regulatory incident reporting workflow",
+        "description": "Workflow that prepares and submits incident reports to CERT-In and SEBI within twenty-four hours of detection.",
+        "control_type": "Corrective",
+        "frequency": "Per incident",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2025-12-10"
+      }
+    },
+    {
+      "id": "CTL-LOG-01",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-LOG-01",
+        "name": "Central log forwarding and retention",
+        "description": "Forwards logs from ICT systems to the SIEM and retains them for ninety days.",
+        "control_type": "Detective",
+        "frequency": "Continuous",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-09-01"
+      }
+    },
+    {
+      "id": "CTL-LOG-02",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-LOG-02",
+        "name": "NTP synchronisation monitoring",
+        "description": "Synchronises the internal NTP Servers with pool.ntp.org and alerts on clock drift above one second.",
+        "control_type": "Detective",
+        "frequency": "Continuous",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-09-01"
+      }
+    },
+    {
+      "id": "CTL-LOG-03",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-LOG-03",
+        "name": "24x7 security monitoring",
+        "description": "Security Operations Centre monitoring and triage of SIEM alerts around the clock.",
+        "control_type": "Detective",
+        "frequency": "Continuous",
+        "key_control": true,
+        "status": "Effective",
+        "last_tested": "2026-09-01"
+      }
+    },
+    {
+      "id": "CTL-DP-01",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-DP-01",
+        "name": "Consent capture and logging",
+        "description": "Captures client consent with a time stamp in the Onboarding App and supports withdrawal of consent.",
+        "control_type": "Preventive",
+        "frequency": "Per onboarding",
+        "key_control": false,
+        "status": "Effective",
+        "last_tested": "2026-08-01"
+      }
+    },
+    {
+      "id": "CTL-DP-02",
+      "label": "Control",
+      "properties": {
+        "id": "CTL-DP-02",
+        "name": "Automated purge job",
+        "description": "Deletes personal data after the retention period ends and logs each purge run for quarterly review.",
+        "control_type": "Preventive",
+        "frequency": "Monthly",
+        "key_control": false,
+        "status": "Partially effective",
+        "last_tested": "2026-08-01"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "type": "HAS_DOMAIN",
+      "from": "ORG-ARTHVEDA",
+      "to": "DOM-01"
+    },
+    {
+      "type": "HAS_POLICY",
+      "from": "DOM-01",
+      "to": "POL-KYC-01"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "POL-KYC-01",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-KYC-01",
+      "to": "SEC-KYC-1"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-KYC-01",
+      "to": "SEC-KYC-2"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-KYC-2",
+      "to": "SEC-KYC-2.1"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-KYC-2",
+      "to": "SEC-KYC-2.2"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-KYC-2",
+      "to": "SEC-KYC-2.3"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-KYC-2",
+      "to": "SEC-KYC-2.4"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-KYC-01",
+      "to": "SEC-KYC-3"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-KYC-3",
+      "to": "SEC-KYC-3.1"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-KYC-3",
+      "to": "SEC-KYC-3.2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-KYC-01",
+      "to": "SEC-KYC-4"
+    },
+    {
+      "type": "HAS_POLICY",
+      "from": "DOM-01",
+      "to": "POL-ACC-01"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "POL-ACC-01",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ACC-01",
+      "to": "SEC-ACC-1"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ACC-01",
+      "to": "SEC-ACC-2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ACC-01",
+      "to": "SEC-ACC-3"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ACC-01",
+      "to": "SEC-ACC-4"
+    },
+    {
+      "type": "HAS_DOMAIN",
+      "from": "ORG-ARTHVEDA",
+      "to": "DOM-02"
+    },
+    {
+      "type": "HAS_POLICY",
+      "from": "DOM-02",
+      "to": "POL-ISP-01"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "POL-ISP-01",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ISP-01",
+      "to": "SEC-ISP-1"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ISP-01",
+      "to": "SEC-ISP-2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ISP-01",
+      "to": "SEC-ISP-3"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-ISP-3",
+      "to": "SEC-ISP-3.1"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-ISP-3",
+      "to": "SEC-ISP-3.2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ISP-01",
+      "to": "SEC-ISP-4"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-ISP-01",
+      "to": "SEC-ISP-5"
+    },
+    {
+      "type": "HAS_POLICY",
+      "from": "DOM-02",
+      "to": "POL-TPR-01"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "POL-TPR-01",
+      "to": "OWN-AS10812"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-TPR-01",
+      "to": "SEC-TPR-1"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-TPR-01",
+      "to": "SEC-TPR-2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-TPR-01",
+      "to": "SEC-TPR-3"
+    },
+    {
+      "type": "HAS_DOMAIN",
+      "from": "ORG-ARTHVEDA",
+      "to": "DOM-03"
+    },
+    {
+      "type": "HAS_POLICY",
+      "from": "DOM-03",
+      "to": "POL-IRP-01"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "POL-IRP-01",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-IRP-01",
+      "to": "SEC-IRP-1"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-IRP-01",
+      "to": "SEC-IRP-2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-IRP-01",
+      "to": "SEC-IRP-3"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-IRP-01",
+      "to": "SEC-IRP-4"
+    },
+    {
+      "type": "HAS_DOMAIN",
+      "from": "ORG-ARTHVEDA",
+      "to": "DOM-04"
+    },
+    {
+      "type": "HAS_POLICY",
+      "from": "DOM-04",
+      "to": "POL-LOG-01"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "POL-LOG-01",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-LOG-01",
+      "to": "SEC-LOG-1"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-LOG-01",
+      "to": "SEC-LOG-2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-LOG-01",
+      "to": "SEC-LOG-3"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-LOG-01",
+      "to": "SEC-LOG-4"
+    },
+    {
+      "type": "HAS_DOMAIN",
+      "from": "ORG-ARTHVEDA",
+      "to": "DOM-05"
+    },
+    {
+      "type": "HAS_POLICY",
+      "from": "DOM-05",
+      "to": "POL-DP-01"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "POL-DP-01",
+      "to": "OWN-AS10755"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-DP-01",
+      "to": "SEC-DP-1"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-DP-01",
+      "to": "SEC-DP-2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-DP-01",
+      "to": "SEC-DP-3"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-DP-3",
+      "to": "SEC-DP-3.1"
+    },
+    {
+      "type": "HAS_SUBSECTION",
+      "from": "SEC-DP-3",
+      "to": "SEC-DP-3.2"
+    },
+    {
+      "type": "HAS_SECTION",
+      "from": "POL-DP-01",
+      "to": "SEC-DP-4"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.1",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.1",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-KYC-2.1",
+      "to": "SEC-KYC-2.3"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.2",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.2",
+      "to": "SYS-CKYC"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.2",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.3",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-KYC-2.3",
+      "to": "SEC-ISP-3.2"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.4",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-2.4",
+      "to": "SYS-NOTIFY"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-3",
+      "to": "SYS-KRA"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-3",
+      "to": "SYS-CKYC"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-3.1",
+      "to": "SYS-KRA"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-3.1",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-KYC-3.1",
+      "to": "SEC-KYC-2.2"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-3.2",
+      "to": "SYS-KRA"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-KYC-4",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-KYC-4",
+      "to": "SEC-DP-3.1"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ACC-2",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ACC-2",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ACC-2",
+      "to": "SYS-OMS"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-ACC-2",
+      "to": "SEC-KYC-2.4"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ACC-3",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ACC-3",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ACC-4",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-ACC-4",
+      "to": "SEC-KYC-3.1"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-2",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-2",
+      "to": "SYS-OMS"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-3.1",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-3.1",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-3.2",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-3.2",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-ISP-4",
+      "to": "SEC-IRP-3"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-5",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-ISP-5",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-TPR-2",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-TPR-2",
+      "to": "SYS-NOTIFY"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-TPR-2",
+      "to": "SEC-ISP-5"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-TPR-3",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-TPR-3",
+      "to": "SYS-NOTIFY"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-TPR-3",
+      "to": "SEC-IRP-3"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-IRP-2",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-IRP-3",
+      "to": "SEC-ISP-4"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-IRP-3",
+      "to": "SEC-LOG-2"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-LOG-2",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-LOG-2",
+      "to": "SYS-OMS"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-LOG-2",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-LOG-3",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-LOG-3",
+      "to": "SYS-NTP"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-LOG-4",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-LOG-4",
+      "to": "SEC-IRP-2"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-DP-2",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-DP-3.1",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-DP-3.1",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-DP-3.1",
+      "to": "SEC-LOG-2"
+    },
+    {
+      "type": "REFERENCES",
+      "from": "SEC-DP-3.1",
+      "to": "SEC-KYC-4"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-DP-3.2",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-DP-3.2",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "GOVERNS",
+      "from": "SEC-DP-4",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-ONB",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-ONB",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-ONB",
+      "to": "SYS-KRA"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-ONB",
+      "to": "SYS-CKYC"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-ONB",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-ONB",
+      "to": "SYS-NOTIFY"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-VIPV",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-VIPV",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-KRA",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-KRA",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-CKYC",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-CKYC",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-BO",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-BO",
+      "to": "SYS-NTP"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-OMS",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-OMS",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-OMS",
+      "to": "SYS-NTP"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-SIEM",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": "SYS-SIEM",
+      "to": "SYS-NTP"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-NTP",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-DMS",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "SYS-NOTIFY",
+      "to": "OWN-AS10812"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-2.2",
+      "to": "CTL-KYC-01"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-01",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-01",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-2.1",
+      "to": "CTL-KYC-02"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-02",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-02",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-02",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-2.3",
+      "to": "CTL-KYC-03"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-03",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-03",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-2.3",
+      "to": "CTL-KYC-04"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-04",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-04",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-2.3",
+      "to": "CTL-KYC-05"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-05",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-05",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-05",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-2.3",
+      "to": "CTL-KYC-06"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-06",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-06",
+      "to": "OWN-AS10427"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-2.4",
+      "to": "CTL-KYC-07"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-07",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-07",
+      "to": "SYS-NOTIFY"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-07",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-3.1",
+      "to": "CTL-KYC-08"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-08",
+      "to": "SYS-KRA"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-08",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-08",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-3.2",
+      "to": "CTL-KYC-09"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-09",
+      "to": "SYS-KRA"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-09",
+      "to": "OWN-AS10518"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-KYC-4",
+      "to": "CTL-KYC-10"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-DP-3.1",
+      "to": "CTL-KYC-10"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-KYC-10",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-KYC-10",
+      "to": "OWN-AS10755"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-ACC-2",
+      "to": "CTL-ACC-01"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ACC-01",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ACC-01",
+      "to": "SYS-OMS"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-ACC-01",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-ACC-3",
+      "to": "CTL-ACC-02"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ACC-02",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-ACC-02",
+      "to": "OWN-AS10691"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-ISP-2",
+      "to": "CTL-ISP-01"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ISP-01",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ISP-01",
+      "to": "SYS-OMS"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-ISP-01",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-ISP-3.1",
+      "to": "CTL-ISP-02"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-ISP-3.2",
+      "to": "CTL-ISP-02"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ISP-02",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ISP-02",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-ISP-02",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-ISP-4",
+      "to": "CTL-ISP-03"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ISP-03",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-ISP-03",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-ISP-5",
+      "to": "CTL-ISP-04"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ISP-04",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-ISP-04",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-ISP-04",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-TPR-2",
+      "to": "CTL-TPR-01"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-TPR-3",
+      "to": "CTL-TPR-01"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-TPR-01",
+      "to": "SYS-VIPV"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-TPR-01",
+      "to": "SYS-NOTIFY"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-TPR-01",
+      "to": "OWN-AS10812"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-IRP-3",
+      "to": "CTL-IRP-01"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-IRP-01",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-IRP-01",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-LOG-2",
+      "to": "CTL-LOG-01"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-LOG-01",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-LOG-01",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-LOG-3",
+      "to": "CTL-LOG-02"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-LOG-02",
+      "to": "SYS-NTP"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-LOG-02",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-LOG-02",
+      "to": "OWN-AS10384"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-LOG-4",
+      "to": "CTL-LOG-03"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-LOG-03",
+      "to": "SYS-SIEM"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-LOG-03",
+      "to": "OWN-AS10233"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-DP-2",
+      "to": "CTL-DP-01"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-DP-01",
+      "to": "SYS-ONB"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-DP-01",
+      "to": "OWN-AS10755"
+    },
+    {
+      "type": "ENFORCED_BY",
+      "from": "SEC-DP-3.2",
+      "to": "CTL-DP-02"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-DP-02",
+      "to": "SYS-BO"
+    },
+    {
+      "type": "IMPLEMENTED_IN",
+      "from": "CTL-DP-02",
+      "to": "SYS-DMS"
+    },
+    {
+      "type": "OWNED_BY",
+      "from": "CTL-DP-02",
+      "to": "OWN-AS10755"
+    }
+  ]
+}
