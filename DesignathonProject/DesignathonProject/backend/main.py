@@ -27,11 +27,6 @@ from routers.finding_router import router as finding_router
 from routers.gap_router import router as gap_router
 from routers.graph_router import router as graph_router
 from routers.source_router import router as source_router
-from services.automation.sebi_circular_monitor import (
-    POLL_INTERVAL_SECONDS,
-    run_monitor,
-)
-from services.automation.rbi_circular_monitor import poll_after_sebi
 from routers.owner_router import router as owner_router
 from services.action_plans.owner_backfill import assign_unowned_actions
 from services.assistant.assistant_service import AssistantService
@@ -98,17 +93,24 @@ async def lifespan(app: FastAPI):
     app.state.llm = get_llm()
     if not app.state.llm.available:
         logger.warning("GEMINI_API_KEY is not set; LLM features are disabled")
+    if settings.use_cloud_embed and not settings.gemini_api_key:
+        logger.warning("USE_CLOUD_EMBED is enabled but GEMINI_API_KEY is not set; embedding requests will fail")
     logger.info("Embedding model and LLM client (%s) ready", app.state.llm.model)
 
-    monitor_stop_event = threading.Event()
-    monitor_thread = threading.Thread(
-        target=run_monitor,
-        args=(monitor_stop_event,),
-        kwargs={"headless": settings.circular_monitor_headless, "after_poll": poll_after_sebi},
-        name="sebi-rbi-circular-monitor",
-        daemon=True,
-    )
+    monitor_stop_event = None
+    monitor_thread = None
     if settings.circular_monitor_enabled:
+        from services.automation.rbi_circular_monitor import poll_after_sebi
+        from services.automation.sebi_circular_monitor import POLL_INTERVAL_SECONDS, run_monitor
+
+        monitor_stop_event = threading.Event()
+        monitor_thread = threading.Thread(
+            target=run_monitor,
+            args=(monitor_stop_event,),
+            kwargs={"headless": settings.circular_monitor_headless, "after_poll": poll_after_sebi},
+            name="sebi-rbi-circular-monitor",
+            daemon=True,
+        )
         monitor_thread.start()
         logger.info(
             "SEBI circular monitor started in the background; RBI runs immediately "
@@ -129,12 +131,14 @@ async def lifespan(app: FastAPI):
         yield
     finally:
         logger.info("Aegis AI API shutting down")
-        monitor_stop_event.set()
-        if monitor_thread.is_alive():
+        if monitor_stop_event is not None:
+            monitor_stop_event.set()
+        if monitor_thread is not None and monitor_thread.is_alive():
             await asyncio.to_thread(monitor_thread.join, 75)
             if monitor_thread.is_alive():
                 logger.warning("SEBI/RBI circular monitors did not stop before shutdown")
         await app.state.tasks.shutdown()
+        await app.state.embedder.aclose()
         await app.state.llm.aclose()
         await close_driver()
         await close_db()

@@ -47,7 +47,7 @@ async def extract_graph_from_documents():
 @router.post("/ingest", dependencies=admin_only)
 async def ingest_extracted_graph(
     reset: bool = Query(False, description="Delete all nodes in the database before ingesting"),
-    embed: bool = Query(True, description="Compute embeddings when EMBED_MODEL_PATH is set"),
+    embed: bool = Query(True, description="Compute embeddings using the configured local or Gemini embedding model"),
 ):
     if not settings.extracted_graph_path.exists():
         raise HTTPException(status_code=404, detail="Extracted graph not found; call POST /api/graph/extract first")

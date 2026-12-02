@@ -55,6 +55,7 @@ class Settings:
     neo4j_password: str = os.getenv("NEO4J_PASSWORD", "")
     neo4j_database: str = os.getenv("NEO4J_DATABASE", "regulatory-monitor")
     embed_model_path: str = _embedding_model_path()
+    use_cloud_embed: bool = _flag("USE_CLOUD_EMBED", False)
 
     # Sign-in for compliance officers, action owners and administrators. Seeded and invited accounts use
     # SEED_USER_PASSWORD, so change it (or the password hashes) outside of demos.
@@ -87,7 +88,7 @@ class Settings:
     log_backups: int = int(os.getenv("LOG_BACKUPS") or 10)
     log_to_console: bool = _flag("LOG_TO_CONSOLE", True)
 
-    # The Playwright SEBI/RBI circular collectors. They are OFF unless CIRCULAR_MONITOR_ENABLED=true; when on,
+    # Playwright-based SEBI/RBI circular collectors. They are OFF unless CIRCULAR_MONITOR_ENABLED=true; when on,
     # they open a visible browser window unless CIRCULAR_MONITOR_HEADLESS=true.
     circular_monitor_enabled: bool = _flag("CIRCULAR_MONITOR_ENABLED", False)
     circular_monitor_headless: bool = _flag("CIRCULAR_MONITOR_HEADLESS", False)
@@ -109,7 +110,7 @@ class Settings:
     chunks_per_batch: int = int(os.getenv("CHUNKS_PER_BATCH") or 3)
     obligations_per_batch: int = int(os.getenv("OBLIGATIONS_PER_BATCH") or 3)
     action_due_buffer_days: int = int(os.getenv("ACTION_DUE_BUFFER_DAYS") or 7)
-    extraction_concurrency: int = int(os.getenv("EXTRACTION_CONCURRENCY") or 8)
+    extraction_concurrency: int = int(os.getenv("EXTRACTION_CONCURRENCY") or 2)
     duplicate_similarity: float = float(os.getenv("DUPLICATE_SIMILARITY") or 0.92)
     applicability_vector_threshold: float = float(os.getenv("APPLICABILITY_VECTOR_THRESHOLD") or 0.85)
 
