@@ -1,5 +1,7 @@
 """CORS, host checking, security headers and error hygiene on the real app."""
 
+from config import _allowed_hosts
+
 
 def test_allowed_origin_gets_cors_headers(client):
     response = client.options("/api/circulars", headers={
@@ -20,6 +22,13 @@ def test_other_origins_get_no_cors_grant(client):
 
 def test_untrusted_host_header_is_refused(client):
     assert client.get("/api/health", headers={"Host": "evil.example"}).status_code == 400
+
+
+def test_render_hostname_is_added_to_allowed_hosts(monkeypatch):
+    monkeypatch.setenv("ALLOWED_HOSTS", "localhost,127.0.0.1")
+    monkeypatch.setenv("RENDER_EXTERNAL_HOSTNAME", "aegis-docker.onrender.com")
+
+    assert _allowed_hosts() == ("localhost", "127.0.0.1", "aegis-docker.onrender.com")
 
 
 def test_responses_carry_security_headers(client, officer):

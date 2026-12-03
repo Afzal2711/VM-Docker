@@ -23,6 +23,14 @@ def _list(name: str, default: str) -> tuple[str, ...]:
     return tuple(item.strip() for item in (os.getenv(name) or default).split(",") if item.strip())
 
 
+def _allowed_hosts() -> tuple[str, ...]:
+    hosts = _list("ALLOWED_HOSTS", "localhost,127.0.0.1,testserver")
+    render_hostname = (os.getenv("RENDER_EXTERNAL_HOSTNAME") or "").strip()
+    if render_hostname and "*" not in hosts and render_hostname not in hosts:
+        hosts += (render_hostname,)
+    return hosts
+
+
 def _embedding_model_path() -> str:
     model_path = (BASE_DIR / (os.getenv("EMBED_MODEL_PATH") or "../Embedding_model")).resolve()
     nested_model_path = model_path / "Embedding_model"
@@ -66,7 +74,7 @@ class Settings:
     # HTTP hardening. Only the listed browser origins may call the API; list the deployed frontend URL here.
     cors_origins: tuple[str, ...] = _list("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
     # Host headers the API answers to (Host header attack protection); "*" accepts any.
-    allowed_hosts: tuple[str, ...] = _list("ALLOWED_HOSTS", "localhost,127.0.0.1,testserver")
+    allowed_hosts: tuple[str, ...] = _allowed_hosts()
     # The interactive API docs (/docs, /redoc, /openapi.json) are off unless switched on, so production does not
     # publish the API surface.
     enable_docs: bool = _flag("ENABLE_API_DOCS", False)
